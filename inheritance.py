@@ -333,24 +333,7 @@
 # p.calculate_salary()  
 # c.calculate_salary() 
 
-# --------------------------------------------------------------------------------------------------------------------------------------------
-
-# Create two parent classes with a method named info().inspect the child class MRO and explain which method is executed.
-
-# class ParentA:
-#     def info(self):
-#         print("Info from ParentA")
-
-# class ParentB:
-#     def info(self):
-#         print("Info from ParentB")
-
-# class Child(ParentB, ParentA):
-#     pass
-
-
-# c = Child()
-# c.info()      
+    
 
 
 
