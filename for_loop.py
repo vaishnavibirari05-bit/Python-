@@ -236,15 +236,6 @@
 #         largest = num
 # print("Largest number =", largest)
 
-# 48. Write a program to print this pattern:
-# for i in range(1, 6):
-#     print("*" * i)
-
-# 49. Write a program to print this pattern:
-for i in range(1, 6):
-    for j in range(1, i + 1):
-        print(j, end="")
-    print()
 
 
 
