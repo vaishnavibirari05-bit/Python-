@@ -121,7 +121,7 @@
 # m1 = marks_list.copy()
 # marks_list == m1
 
-marks_list = [4, 78, 96, 54, 94, 80]
+# marks_list = [4, 78, 96, 54, 94, 80]
 
 
 # m1 = marks_list.copy()
@@ -142,5 +142,5 @@ marks_list = [4, 78, 96, 54, 94, 80]
 # print(marks_list)
 
 
-marks_list.sort()
-print(marks_list)
+# marks_list.sort()
+# print(marks_list)
