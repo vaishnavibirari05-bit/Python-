@@ -80,7 +80,7 @@
 #     print("Not divisible")
 # ```
 
-# ### 8. Check Number Is Not Zero
+#  8. Check Number Is Not Zero
 # ```python
 # num = int(input("Enter a number: "))
 
@@ -90,8 +90,8 @@
 #     print("Number is zero")
 # ```
 
-# ### 9. Check Username and Password
-# ```python
+# 9. Check Username and Password
+
 # username = input("Enter username: ")
 # password = input("Enter password: ")
 
@@ -99,15 +99,5 @@
 #     print("Login successful")
 # else:
 #     print("Invalid username or password")
-# ```
 
-# ### 10. Check Student Pass
-# ```python
-# m1 = int(input("Enter first subject marks: "))
-# m2 = int(input("Enter second subject marks: "))
 
-# if m1 >= 35 and m2 >= 35:
-#     print("Student is pass")
-# else:
-#     print("Student is fail")
-# ```
