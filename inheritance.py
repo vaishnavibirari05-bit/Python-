@@ -1,3 +1,24 @@
+"""
+Inheritance :
+    Inheritance is OOP feature.
+    In this the new clss(Child/sub) is based on the existing class(Parent/super).
+    The child class can reuse accessible attributes and methods from the parent and can add or customize it's behaviour.
+    Simply, child class inherits the features of the parent class.
+    It is also known as IS-A Relationship.
+    
+
+Syntax :
+    class Parent():
+        # attributes and methods
+        pass
+        
+    class Child(Parent):
+        # additional attributes & methods
+        pass
+
+"""
+
+
 # 1. Single Inheritance – Animal
 
 # Create a parent class Animal with a method eat().
