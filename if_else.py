@@ -42,11 +42,4 @@
 # else:
 #     print("both number are different")
 
-# # 6. Write a program to display Pass if marks are 35 or above; otherwise display Fail.
-
-# marks = int(input("Enter the marks:-"))
-# if marks >= 35:
-#     print("pass")
-# else:
-#     print("failed")
 
